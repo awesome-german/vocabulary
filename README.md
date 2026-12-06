@@ -336,6 +336,7 @@ Learning German vocabulary effectively requires the right tools, resources, and 
 - [Business German Vocabulary](https://www.memrise.com/courses/english/business-german/) - Specialized vocabulary for professional contexts.
 
 ## Tools and Software
+- [Word Ladder Deutsch](https://getwordladder.com/de) - Free, ad-free German word ladder browser game and daily vocabulary puzzle (no login required).
 
 ### Browser Extensions
 
